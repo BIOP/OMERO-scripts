@@ -13,7 +13,7 @@
  * 
  * 
  * Dependencies
- *  - Fiji update site OMERO 5.5-5.6
+ *  - omero_ij-5.8.6-all.jar
  *  - Fiji update site PTBIOP, with simple-omero-client
  * 
  * Author: Rémy Dornier, EPFL - PTBIOP 
