@@ -443,6 +443,7 @@ See http://help.openmicroscopy.org/scripts.html""",
 
         # wrap client to use the Blitz Gateway
         conn = BlitzGateway(client_obj=client)
+        conn.c.enableKeepAlive(570)
 
         # convert Dataset(s) to Plate(s). Returns new plates or screen
         new_obj, message = datasets_to_plates(conn, script_params)

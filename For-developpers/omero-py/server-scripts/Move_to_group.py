@@ -729,6 +729,7 @@ def run_script():
 
         # wrap client to use the Blitz Gateway
         conn = BlitzGateway(client_obj=client)
+        conn.c.enableKeepAlive(570)
         current_group = conn.getGroupFromContext()
         print("script params")
         for k, v in script_params.items():

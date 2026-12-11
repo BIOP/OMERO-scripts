@@ -235,6 +235,7 @@ def run_script():
 
         # wrap client to use the Blitz Gateway
         conn = BlitzGateway(client_obj=client)
+        conn.c.enableKeepAlive(570)
         print("script params")
         for k, v in script_params.items():
             print(k, v)
